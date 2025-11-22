@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kutubxona - Kitob buyurtma formasi</title>
+  <link rel="stylesheet" href="../css/Topshiriqlab3.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2> Kutubxona – Kitob buyurtma formasi</h2>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend> Foydalanuvchi ma’lumotlari</legend>
+
+        <label for="fullname">F.I.Sh:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Ismingiz va familiyangiz" required>
+
+        <label for="phone">Telefon raqam:</label>
+        <input type="tel" id="phone" name="phone" placeholder="+998901234567"
+               pattern="^\+998\d{9}$" required>
+
+        <label for="email">Email manzil:</label>
+        <input type="email" id="email" name="email" placeholder="misol@email.com">
+      </fieldset>
+
+      <fieldset>
+        <legend>Kitob ma’lumotlari</legend>
+
+        <label for="bookname">Kitob nomi:</label>
+        <input type="text" id="bookname" name="bookname" placeholder="Masalan: Alkimyogar" required>
+
+        <label for="author">Muallif:</label>
+        <input type="text" id="author" name="author" placeholder="Masalan: Paulo Koelyo">
+
+        <label for="genre">Kitob janri:</label>
+        <select id="genre" name="genre" required>
+          <option value="">Tanlang...</option>
+          <option>Badiiy</option>
+          <option>Ilmiy</option>
+          <option>O‘quv</option>
+          <option>Detektiv</option>
+          <option>Fantastika</option>
+        </select>
+
+        <label for="count">Kitoblar soni:</label>
+        <input type="number" id="count" name="count" min="1" max="5" value="1">
+      </fieldset>
+      <fieldset>
+        <legend> Buyurtma ma’lumotlari</legend>
+
+        <label for="delivery">Yetkazib berish usuli:</label>
+        <select id="delivery" name="delivery" required>
+          <option value="">Tanlang...</option>
+          <option value="kutubxona">Kutubxonadan olish</option>
+          <option value="pochta">Pochta orqali</option>
+          <option value="pdf">Elektron (PDF) shaklda</option>
+        </select>
+
+        <label>To‘lov usuli:</label>
+        <div class="payment-options">
+          <label><input type="radio" name="payment" value="naqd" required> Naqd</label>
+          <label><input type="radio" name="payment" value="karta"> Karta orqali</label>
+          <label><input type="radio" name="payment" value="online"> Online to‘lov</label>
+        </div>
+
+        <label for="message">Qo‘shimcha izoh:</label>
+        <textarea id="message" name="message" rows="3" placeholder="Masalan: iltimos, tezroq tayyorlang..."></textarea>
+      </fieldset>
+
+      <button type="submit">Buyurtma berish</button>
+    </form>
+  </div>
+</body>
+</html>
